@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shopify": {
+      "command": "node",
+      "args": ["scripts/run-shopify-mcp.mjs"]
+    }
+  }
+}
