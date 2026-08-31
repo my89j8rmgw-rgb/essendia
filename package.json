@@ -1,0 +1,8 @@
+{
+  "name": "essendia",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "shopify:verify": "node scripts/verify-shopify-connection.mjs"
+  }
+}
